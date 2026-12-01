@@ -1,6 +1,6 @@
 {
     "devDependencies": {
-        "renovate": "44.259.0"
+        "renovate": "44.259.1"
     },
     "scripts": {
         "renovate:validate": "renovate-config-validator base.json5",
